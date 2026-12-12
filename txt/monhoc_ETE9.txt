@@ -1,0 +1,11 @@
+MI1111|Giai tich I|4|1|1|1
+MI1141|Dai so|4|1|1|1
+PE1014|Ly luan TDTT|1|1|1|0
+ET2031|Ky thuat lap trinh C/C++|2|1|1|1
+ET2000|Nhap mon DTVT|2|1|1|1
+PH1111|Vat ly dai cuong I|3|1|2|1
+MI1121|Giai tich II|3|1|2|1
+ET2100|Cau truc du lieu va giai thuat|2|1|2|1
+MI1131|Giai tich III|3|1|2|1
+MI2020|Xac suat thong ke|3|2|1|1
+IT1110|Tin hoc dai cuong|4|1|2|1

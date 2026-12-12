@@ -1,0 +1,9 @@
+MI1111|Giai tich I|4|1|1|1
+MI1141|Dai so|4|1|1|1
+IT1110|Tin hoc dai cuong|4|1|1|1
+SSH1111|Triet hoc Mac-Lenin|3|1|1|1
+PE1014|Ly luan TDTT|1|1|1|0
+MI1121|Giai tich II|3|1|2|1
+PH1110|Vat ly dai cuong I|3|1|2|1
+EE2000|Tin hieu va he thong|3|2|1|1
+EE2020|Ly thuyet mach dien I|3|2|1|1

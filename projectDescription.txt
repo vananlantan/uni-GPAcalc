@@ -1,0 +1,26 @@
+=====================University GPA Calculation System========================
+1. Tổng quan
+- 
+- 
+- 
+- Các tệp dữ liệu trong folder:
++ main.cpp: chương trình chạy chính
++ nganh.txt: File read-only lưu trữ thông tin các mã ngành
++ monhoc_(...): File read-only lưu trữ thông tin các học phần trong CTDT
+
+2. Chức năng chính
+(Chức năng 1): Tra cứu các học phần theo ngành
+(Chức năng 2): Đặc tả cách tính điểm học phần
+(Chức năng 3): Tính sự khả thi của mục tiêu học tập
+(Chức năng 4): Tính điểm GPA học kỳ / In ra bảng kết quả học tập
+
+3. Chi tiết
+- Các struct:
++ 
++ 
++ 
+
+==================================================================
+1. Overview
+2. Features
+3. 

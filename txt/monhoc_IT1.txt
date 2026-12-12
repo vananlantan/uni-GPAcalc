@@ -1,0 +1,16 @@
+MI1111|Giai tich I|4|1|1|1
+MI1141|Dai so|4|1|1|1
+IT1110|Tin hoc dai cuong|4|1|1|1
+SSH1111|Triet hoc Mac-Lenin|3|1|1|1
+PE1014|Ly luan TDTT|1|1|1|0
+MI1121|Giai tich II|3|1|2|1
+PH1110|Vat ly dai cuong I|3|1|2|1
+IT3020|Toan roi rac|3|1|2|1
+SSH1121|Kinh te chinh tri Mac-Lenin|2|1|2|1
+IT3011|Cau truc du lieu va thuat toan|2|2|1|1
+IT3040|Ky thuat lap trinh|2|2|1|1
+IT3030|Kien truc may tinh|3|2|1|1
+MI2020|Xac suat thong ke|3|2|1|1
+IT3100|Lap trinh huong doi tuong|2|2|2|1
+IT3070|Nguyen ly he dieu hanh|3|2|2|1
+IT3080|Mang may tinh|3|2|2|1
