@@ -5,44 +5,23 @@
 #include<vector>
 #include<cmath>
 #include<map>
+
+#include"Struct.h"
+#include"DocGhi.h"
+#include"TinhDiem.h"
+#include"GiaoDien.h" 
+
 using namespace std;
 
-struct nganhHoc{
-    string maNganh; // VD: IT1
-    string tenNganh;// VD: Khoa hoc May tinh
-    int tinChi;// VD: 132
-};
-struct MonHoc{
-    string maMon;
-    string tenMon;
-    int Nam;
-    int Ky;
-    bool tinhGPA;
-};
-// Ket qua cua sinh vien o mot mon (du lieu nguoi dung nhap)
-struct KetQua {
-    string maMon;
-    double trongSoCK;    // vd 0.6 nghia la QT 40% - CK 60%
-    double diemGK;       // -1 = chua co
-    double diemCK;       // -1 = chua thi
-    double congTru;      // diem cong/tru chuyen can, tich cuc
-    string mucTieu; // "" = khong dat muc tieu
-};
-
-struct HocKy {
-    string ten;                 // vd: 20241
-    vector<KetQua> dsMon;
-};
-
-struct SinhVien {
-    string mssv;
-    string hoTen;
-    string maNganh;
-    vector<HocKy> dsKy;
-};
 
 int main(){
-    
-    int MSSV;
+    DuLieu data;
+    data.dsNganh = docnganh("txt/nganh.txt"); // luu toan bo file readonly vao folder txt
+    data.bangDiem = docQuyDinh("txt/quydinh.txt");
+// log in
+    if (!LogIn(data)) return 1;
 
+    // chon 0 se ghi file sv_<MSSV>.txt roi thoat
+    MainMenu(data);
+    return 0;
 }
